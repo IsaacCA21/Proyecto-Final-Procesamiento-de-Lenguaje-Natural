@@ -1,0 +1,15 @@
+numpy
+pandas
+matplotlib
+seaborn
+vaderSentiment
+ucimlrepo
+keras
+tensorflow
+torch
+transformers
+accelerate
+scikit-learn
+nltk
+spacy
+gensim
