@@ -2,7 +2,7 @@
 
 ## 1. Descripción del módulo
 
-Este módulo reúne el trabajo de clase del cuaderno `tema_03_representaciones_vectoriales_y_embeddings.ipynb` sobre cómo pasar del texto a representaciones numéricas y vectoriales en Procesamiento de Lenguaje Natural:
+Este módulo reúne el trabajo de clase del cuaderno `tema_03.ipynb` sobre cómo pasar del texto a representaciones numéricas y vectoriales en Procesamiento de Lenguaje Natural:
 
 - **One Hot Encoding:** Representación binaria de cada token mediante vectores con un único `1` en la posición correspondiente al vocabulario y `0` en el resto, junto con el cálculo práctico del tamaño de una matriz densa en memoria.
 - **Bag of Words (BoW):** Representación de oraciones o documentos como vectores sobre el vocabulario para comparar coincidencia de términos mediante producto punto.

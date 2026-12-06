@@ -82,9 +82,18 @@ Se emplean `temperature=0.4`, `top_p=0.7` y `max_new_tokens=150`. La salida debe
 
 **Limitaciones:** el perceptrón simple solo aprende problemas linealmente separables; el rendimiento depende de arquitectura e hiperparámetros; una CNN local no captura por sí sola todas las dependencias de largo alcance; el sobreajuste reduce la generalización; y los modelos grandes requieren memoria y cómputo considerables.
 
-## 5 Referencias
+## Referencias bibliográficas y documentación
 
-1. Deerwester, S., Dumais, S. T., Furnas, G. W., Landauer, T. K. y Harshman, R. (1990). *Indexing by Latent Semantic Analysis*. Journal of the American Society for Information Science, 41(6), 391–407. [https://doi.org/10.1002/(SICI)1097-4571(199009)41:6<391::AID-ASI1>3.0.CO;2-9](https://doi.org/10.1002/(SICI)1097-4571(199009)41:6<391::AID-ASI1>3.0.CO;2-9)
-2. Halko, N., Martinsson, P. G. y Tropp, J. A. (2011). *Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix Decompositions*. SIAM Review, 53(2), 217–288. [https://doi.org/10.1137/090771806](https://doi.org/10.1137/090771806)
-3. Scikit-learn. *PCA, TruncatedSVD y LinearDiscriminantAnalysis*. Documentación oficial: [PCA](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html), [TruncatedSVD](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.TruncatedSVD.html) y [LinearDiscriminantAnalysis](https://scikit-learn.org/stable/modules/generated/sklearn.discriminant_analysis.LinearDiscriminantAnalysis.html).
-4. Wolfram MathWorld. *Eckart–Young Theorem*. [https://mathworld.wolfram.com/Eckart-YoungTheorem.html](https://mathworld.wolfram.com/Eckart-YoungTheorem.html)
+Las siguientes fuentes fueron consultadas para respaldar los fundamentos teóricos de las redes neuronales, los modelos de aprendizaje y la generación automática de texto desarrollados en este módulo.
+
+1. McCulloch, W. S., & Pitts, W. (1943). *A logical calculus of the ideas immanent in nervous activity*. Bulletin of Mathematical Biophysics, 5(4), 115–133. https://www.cs.cmu.edu/~./epxing/Class/10715/reading/McCulloch.and.Pitts.pdf
+
+2. Turing, A. M. (1950). *Computing Machinery and Intelligence*. Mind, 59(236), 433–460. https://courses.cs.umbc.edu/471/papers/turing.pdf
+
+3. Lane, H., Howard, C., & Hapke, H. (2019). *Natural Language Processing in Action*. Manning Publications. https://www.manning.com/books/natural-language-processing-in-action
+
+4. Keras. *Keras API Documentation*. Documentación oficial para la construcción, configuración y entrenamiento de redes neuronales. https://keras.io/api/
+
+5. Hugging Face. *Transformers Documentation*. Documentación de las herramientas utilizadas para trabajar con modelos de lenguaje preentrenados y generación de texto. https://huggingface.co/docs/transformers/
+
+6. Qwen Team. *Qwen2.5-3B-Instruct*. Modelo de lenguaje utilizado para experimentar con generación de texto mediante instrucciones. Hugging Face Model Hub. https://huggingface.co/Qwen/Qwen2.5-3B-Instruct

@@ -64,7 +64,6 @@ Proyecto-Final-Procesamiento-de-Lenguaje-Natural/
 ├── 06_Redes_Neuronales_para_PLN/
 │
 ├── recursos/
-└── infografias/
 ```
 
 Cada carpeta temática puede contiene el cuaderno integrador del módulo, su README, la infografía y los recursos o datos necesarios para desarrollar las actividades.

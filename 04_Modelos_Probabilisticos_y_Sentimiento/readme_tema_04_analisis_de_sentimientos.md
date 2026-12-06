@@ -2,7 +2,7 @@
 
 ## 1. Descripción del módulo
 
-Este módulo reúne los tres cuadernos de clase integrados en `tema_04_analisis_de_sentimientos_y_naive_bayes.ipynb` para abordar el análisis de sentimientos desde dos perspectivas complementarias en Procesamiento de Lenguaje Natural:
+Este módulo reúne los tres cuadernos de clase integrados en `tema_04.ipynb` para abordar el análisis de sentimientos desde dos perspectivas complementarias en Procesamiento de Lenguaje Natural:
 
 - **Análisis de sentimientos con VADER (`SentimentIntensityAnalyzer`):** Uso de un lexicón con pesos de polaridad (incluyendo emoticonos, jerga y expresiones multipalabra como `"can't stand"` o `"fed up"`) combinado con reglas de intensidad, negaciones y puntuación para producir proporciones (`neg`, `neu`, `pos`) y un puntaje compuesto (`compound`).
 - **Multinomial Naive Bayes en reseñas de películas (`nltk.corpus.movie_reviews`):** Construcción de matrices *Bag of Words* con `Counter` sobre 2,000 reseñas (`pos` / `neg`), entrenamiento de `MultinomialNB`, reescalado de probabilidad a la escala $[-4, 4]$ y evaluación del error medio y la precisión en entrenamiento (`96.50%`).

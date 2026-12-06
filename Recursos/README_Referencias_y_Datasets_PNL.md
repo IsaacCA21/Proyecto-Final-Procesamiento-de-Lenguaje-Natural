@@ -97,6 +97,15 @@ Estas fuentes respaldan la reducción de matrices término-documento y la búsqu
    Recurso matemático que explica el teorema de Eckart–Young, relacionado con la mejor aproximación de una matriz mediante otra de rango reducido bajo determinadas normas. Este resultado ayuda a fundamentar la interpretación de la aproximación de bajo rango en SVD.  
    https://mathworld.wolfram.com/Eckart-YoungTheorem.html
 
+### 1.6 Redes neuronales y generación de texto
+
+- McCulloch, W. S., & Pitts, W. (1943). *A logical calculus of the ideas immanent in nervous activity*. Bulletin of Mathematical Biophysics, 5(4), 115–133. https://www.cs.cmu.edu/~./epxing/Class/10715/reading/McCulloch.and.Pitts.pdf
+- Lane, H., Howard, C., & Hapke, H. (2019). *Natural Language Processing in Action*. Manning Publications. https://www.manning.com/books/natural-language-processing-in-action
+- Turing, A. M. (1950). *Computing Machinery and Intelligence*. Mind, 59(236), 433–460. https://courses.cs.umbc.edu/471/papers/turing.pdf
+- Keras. *Keras API Documentation*. https://keras.io/api/
+- Hugging Face. *Transformers Documentation*. https://huggingface.co/docs/transformers/
+- Qwen Team. *Qwen2.5-3B-Instruct*. Hugging Face Model Hub. https://huggingface.co/Qwen/Qwen2.5-3B-Instruct
+
 ---
 
 ## 2. Conjuntos de datos y recursos lingüísticos

@@ -12,7 +12,7 @@ Al terminar este tema, el lector podrá:
 
 ---
 
-## 2. Resumen de los cuadernos y temas cubiertos
+## 2. Resumen de los temas cubiertos
 
 En esta carpeta se agrupan los temas base del primer bloque del curso:
 

@@ -2,7 +2,7 @@
 
 ## 1. Descripción del módulo
 
-Este módulo reúne el trabajo práctico del cuaderno `notebook_tema_02_tokenizacion_stopwords_y_lsa.ipynb` sobre la preparación inicial de texto y el análisis de estructuras léxicas y temáticas:
+Este módulo reúne el trabajo práctico del cuaderno `notebook_tema_02.ipynb` sobre la preparación inicial de texto y el análisis de estructuras léxicas y temáticas:
 
 - **Tokenización con expresiones regulares:** Segmentación de cadenas en unidades (*tokens*) mediante `re.split` y `re.compile(...).split`, contrastando patrones que descartan los delimitadores frente a patrones con grupos de captura que los conservan.
 - **Filtrado de *stopwords*:** Depuración de palabras funcionales frecuentes (artículos, preposiciones, conjunciones, pronombres, etc.) utilizando una lista manual, catálogos de `nltk.corpus.stopwords` (inglés y español) y `spacy.lang.es.stop_words`.
