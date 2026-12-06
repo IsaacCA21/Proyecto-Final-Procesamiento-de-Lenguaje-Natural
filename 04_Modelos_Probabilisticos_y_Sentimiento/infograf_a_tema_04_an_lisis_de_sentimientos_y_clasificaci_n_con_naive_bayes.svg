@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 790" width="1120" height="790" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- Fondo limpio -->
+  <rect width="1120" height="790" fill="#f8fafc"/>
+
+  <!-- Encabezado oscuro -->
+  <rect x="24" y="20" width="1072" height="92" rx="14" fill="#061224"/>
+  <rect x="24" y="20" width="8" height="92" rx="4" fill="#2563eb"/>
+  <text x="48" y="58" fill="#ffffff" font-size="25" font-weight="700" letter-spacing="0.4">TEMA 04: ANÁLISIS DE SENTIMIENTOS Y NAIVE BAYES</text>
+  <text x="48" y="86" fill="#cbd5e1" font-size="14">VADER (léxico y reglas), Bag of Words y clasificadores MultinomialNB en películas y recetas</text>
+  <rect x="868" y="42" width="204" height="34" rx="17" fill="#1d4ed8"/>
+  <text x="970" y="64" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0.6">CUADERNO UNIFICADO</text>
+
+  <!-- Sección 1: Flujo -->
+  <text x="24" y="144" fill="#0f172a" font-size="16" font-weight="700">1. Evolución de Enfoques en el Cuaderno</text>
+  <line x1="24" y1="158" x2="1096" y2="158" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <rect x="24" y="172" width="1072" height="104" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Paso 1 -->
+  <rect x="44" y="188" width="224" height="72" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="156" y="210" fill="#1e3a8a" font-size="13" font-weight="700" text-anchor="middle">1. VADER Lexicón y Reglas</text>
+  <text x="156" y="229" fill="#334155" font-size="11.5" text-anchor="middle">Lexicón + emoticonos + negaciones</text>
+  <text x="156" y="246" fill="#475569" font-size="11" text-anchor="middle">compound en [-1, 1] · neg/neu/pos</text>
+
+  <line x1="268" y1="224" x2="300" y2="224" stroke="#2563eb" stroke-width="2.2"/>
+  <polygon points="300,219 310,224 300,229" fill="#2563eb"/>
+
+  <!-- Paso 2 -->
+  <rect x="310" y="188" width="236" height="72" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="428" y="210" fill="#065f46" font-size="13" font-weight="700" text-anchor="middle">2. BoW + MultinomialNB</text>
+  <text x="428" y="229" fill="#334155" font-size="11.5" text-anchor="middle">movie_reviews (2,000 reseñas)</text>
+  <text x="428" y="246" fill="#475569" font-size="11" text-anchor="middle">Error medio: 3.0 · Precisión: 96.50%</text>
+
+  <line x1="546" y1="224" x2="578" y2="224" stroke="#2563eb" stroke-width="2.2"/>
+  <polygon points="578,219 588,224 578,229" fill="#2563eb"/>
+
+  <!-- Paso 3 -->
+  <rect x="588" y="188" width="244" height="72" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="710" y="210" fill="#92400e" font-size="13" font-weight="700" text-anchor="middle">3. CountVectorizer + NB</text>
+  <text x="710" y="229" fill="#334155" font-size="11.5" text-anchor="middle">Recetas UCI #911 (18,182 filas)</text>
+  <text x="710" y="246" fill="#475569" font-size="11" text-anchor="middle">5,000 features · Error: 2.7 · Acc: 87.75%</text>
+
+  <line x1="832" y1="224" x2="864" y2="224" stroke="#2563eb" stroke-width="2.2"/>
+  <polygon points="864,219 874,224 864,229" fill="#2563eb"/>
+
+  <!-- Paso 4 -->
+  <rect x="874" y="188" width="202" height="72" rx="10" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="975" y="210" fill="#5b21b6" font-size="13" font-weight="700" text-anchor="middle">4. Escala y Diagnóstico</text>
+  <text x="975" y="229" fill="#334155" font-size="11.5" text-anchor="middle">Mapeo p_pos * 8 - 4 en [-4, 4]</text>
+  <text x="975" y="246" fill="#475569" font-size="11" text-anchor="middle">Evaluación en entrenamiento y ruido</text>
+
+  <!-- Sección 2: Detalle por bloques -->
+  <text x="24" y="312" fill="#0f172a" font-size="16" font-weight="700">2. Análisis Léxico (VADER) y Modelos Probabilísticos (Naive Bayes)</text>
+  <line x1="24" y1="326" x2="1096" y2="326" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Tarjeta izquierda -->
+  <rect x="24" y="340" width="524" height="248" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="24" y="340" width="524" height="38" rx="12" fill="#eff6ff"/>
+  <text x="42" y="364" fill="#1e3a8a" font-size="14" font-weight="700">VADER: Lexicón, Expresiones y Reglas Contextuales</text>
+
+  <rect x="42" y="390" width="488" height="54" rx="8" fill="#f1f5f9"/>
+  <text x="54" y="411" fill="#0f172a" font-size="12" font-weight="600">sa.polarity_scores(texto) -&gt; {'neg', 'neu', 'pos', 'compound'}</text>
+  <text x="54" y="431" fill="#334155" font-size="11.5">Expresiones multipalabra en lexicón: "can't stand" (-2.0), "fed up" (-1.8), "screwed up" (-1.5)</text>
+
+  <text x="42" y="468" fill="#1e293b" font-size="12.5" font-weight="600">Casos revisados en el cuaderno:</text>
+  <text x="42" y="489" fill="#334155" font-size="12">• Negación atenuada: "Python is not a bad choice..." -&gt; compound 0.431 (positivo).</text>
+  <text x="42" y="510" fill="#334155" font-size="12">• Corpus de prueba: "Absolutely perfect! Love it! :-) :-) :-)" -&gt; +0.94.</text>
+  <text x="42" y="531" fill="#334155" font-size="12">• Contraste: "Horrible! Completly useless :(" -&gt; -0.86; "It was OK..." -&gt; -0.15.</text>
+  <text x="42" y="552" fill="#334155" font-size="12">• Ventaja clave: opera sin requerir entrenamiento sobre un corpus etiquetado.</text>
+
+  <!-- Tarjeta derecha -->
+  <rect x="572" y="340" width="524" height="248" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="572" y="340" width="524" height="38" rx="12" fill="#f5f3ff"/>
+  <text x="590" y="364" fill="#5b21b6" font-size="14" font-weight="700">Multinomial Naive Bayes: Películas y Recetas</text>
+
+  <rect x="590" y="390" width="488" height="54" rx="8" fill="#f1f5f9"/>
+  <text x="602" y="411" fill="#0f172a" font-size="12" font-weight="600">predicted_sentiment = nb.predict_proba(X)[:, 1] * 8 - 4</text>
+  <text x="602" y="431" fill="#334155" font-size="11.5">Clasificación binaria sobre conteos BoW (Counter o CountVectorizer) + MultinomialNB</text>
+
+  <text x="590" y="468" fill="#1e293b" font-size="12.5" font-weight="600">Resultados experimentales del cuaderno:</text>
+  <text x="590" y="489" fill="#334155" font-size="12">• Películas (movie_reviews): 2,000 docs, 39,768 tokens; error medio 3.0; precisión 96.50%.</text>
+  <text x="590" y="510" fill="#334155" font-size="12">• Recetas (UCI #911): 18,182 registros, stars &gt;= 4 -&gt; 1 / -1; max_features=5000.</text>
+  <text x="590" y="531" fill="#334155" font-size="12">• Recetas (desempeño): stop_words='english', error medio 2.7 y accuracy 87.75%.</text>
+  <text x="590" y="552" fill="#334155" font-size="12">• Riesgo metodológico: ambas métricas se calculan sobre los datos de entrenamiento.</text>
+
+  <!-- Recuadro inferior oscuro -->
+  <rect x="24" y="606" width="1072" height="160" rx="14" fill="#061224"/>
+
+  <text x="46" y="636" fill="#60a5fa" font-size="13" font-weight="700">1. Evaluación sin partición:</text>
+  <text x="235" y="636" fill="#e2e8f0" font-size="12.5">Calcular accuracy y error medio sobre entrenamiento puede sobreestimar el rendimiento en datos nuevos.</text>
+
+  <text x="46" y="664" fill="#34d399" font-size="13" font-weight="700">2. Etiquetas y limpieza:</text>
+  <text x="210" y="664" fill="#e2e8f0" font-size="12.5">En recetas, stars = 0 indica sin calificación y los textos contienen entidades HTML (&amp;#34;, &lt;p&gt;) a depurar.</text>
+
+  <text x="46" y="692" fill="#fbbf24" font-size="13" font-weight="700">3. Léxico vs. estadística:</text>
+  <text x="215" y="692" fill="#e2e8f0" font-size="12.5">VADER aprovecha reglas y emoticonos sin entrenar; Naive Bayes aprende frecuencias del dominio etiquetado.</text>
+
+  <text x="46" y="720" fill="#c084fc" font-size="13" font-weight="700">4. Mejora siguiente:</text>
+  <text x="185" y="720" fill="#e2e8f0" font-size="12.5">Incorporar división train/test, limpiar entidades HTML y comparar contra TF-IDF o modelos lineales.</text>
+
+  <text x="46" y="750" fill="#94a3b8" font-size="11.5">Archivo del cuaderno: 04_Analisis_de_Sentimientos_y_Naive_Bayes/tema_04_analisis_de_sentimientos_y_naive_bayes.ipynb</text>
+</svg>
