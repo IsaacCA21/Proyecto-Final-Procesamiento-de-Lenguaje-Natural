@@ -1,0 +1,71 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==============================
+# Entornos virtuales
+# ==============================
+venv/
+.venv/
+env/
+ENV/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# ==============================
+# Google Colab
+# ==============================
+.colab/
+
+# ==============================
+# Archivos temporales
+# ==============================
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Configuración local
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Editores
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# Modelos entrenados y checkpoints
+# ==============================
+*.h5
+*.keras
+*.pt
+*.pth
+*.safetensors
+checkpoints/
+
+# ==============================
+# Caché de modelos y librerías
+# ==============================
+.cache/
+huggingface/
+wandb/
+
+# ==============================
+# Archivos de sistema
+# ==============================
+desktop.ini
